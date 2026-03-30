@@ -1,0 +1,26 @@
+ ROS2 Learning — Week 1: Actions & TF2
+
+Что реализовано
+- Action Server/Client на базе Fibonacci action
+- Отмена задачи (cancel goal)
+- TF2 Broadcaster: публикация фрейма camera_link
+- TF2 Listener: получение трансформации
+
+ Технологии
+ROS2 Jazzy · Python · Ubuntu 24.04
+
+ Как запустить
+```bash
+cd ~/ros2_ws
+colcon build --packages-select week1_actions
+source install/setup.bash
+
+ Терминал 1
+ros2 run week1_actions action_server
+ Терминал 2
+ros2 run week1_actions action_client
+```
+ Что узнал
+- Разница между Topic / Service / Action
+- Структура goal / feedback / result
+- Как работает дерево фреймов TF2
