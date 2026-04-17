@@ -1,0 +1,10 @@
+*.pyc
+*.gv
+*.pdf
+__pycache__/
+build/
+install/
+log/
+worlds/build/
+worlds/install/
+worlds/log/
